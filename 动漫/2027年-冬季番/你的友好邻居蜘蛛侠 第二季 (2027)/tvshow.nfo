@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv>
+  <title>你的友好邻居蜘蛛侠 第二季</title>
+  <originaltitle>你的友好邻居蜘蛛侠</originaltitle>
+  <season_label>第二季</season_label>
+  <season_number>2</season_number>
+  <series_title>你的友好邻居蜘蛛侠</series_title>
+  <series_id>tmdb:138503</series_id>
+  <year>2027</year>
+  <bangumiid>595651</bangumiid>
+  <uniqueid type="imdb">tt16027074</uniqueid>
+  <imdbid>tt16027074</imdbid>
+  <genre>美国</genre>
+  <genre>剧集</genre>
+  <genre>WEB</genre>
+  <genre>2027</genre>
+  <genre>欧美</genre>
+  <genre>ポリゴン・ピクチュアズ</genre>
+  <uniqueid type="tmdb" default="true">138503</uniqueid>
+  <tmdbid>138503</tmdbid>
+</tv>
