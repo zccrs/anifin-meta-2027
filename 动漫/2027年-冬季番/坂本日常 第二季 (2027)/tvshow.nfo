@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <tv>
-  <title>坂本日常 第一季</title>
+  <title>坂本日常 第二季</title>
   <originaltitle>SAKAMOTO DAYS 第2期</originaltitle>
-  <season_label>第一季</season_label>
-  <season_number>1</season_number>
+  <season_label>第二季</season_label>
+  <season_number>2</season_number>
   <series_title>坂本日常</series_title>
   <year>2027</year>
   <plot>为守护与心爱家人的平静日常，
@@ -25,4 +25,5 @@
   <genre>TV</genre>
   <genre>TMS</genre>
   <genre>漫画改</genre>
+  <series_id>series:SakamotoDays</series_id>
 </tv>
