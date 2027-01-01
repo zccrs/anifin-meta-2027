@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "13787106d383",
+  "title": "我们这一家NEXT 新系列",
+  "year": "2027",
+  "tmdb": "",
+  "path": "动漫/2027年-冬季番/我们这一家NEXT 新系列 (2027)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "我们这一家NEXT 新系列 第01话",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1JA2ezwE2s",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "草莓大福不吐皮",
+        "play": 2992,
+        "duration_ms": 1094000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1JA2ezwE2s",
+        "title": "我们这一家NEXT 新系列 第01话",
+        "long_title": "",
+        "duration_ms": 1094000,
+        "page": 0,
+        "author": "草莓大福不吐皮",
+        "play": 2992
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
